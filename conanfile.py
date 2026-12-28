@@ -6,7 +6,7 @@ class PortfolioQA(ConanFile):
     version = "1.0.0"
     settings = "os", "compiler", "build_type", "arch"
     def requirements(self):
-        self.test_requires("gtest/1.15.2")
+        self.test_requires("gtest/1.16.0")
     def layout(self):
         cmake_layout(self)
     def generate(self):
