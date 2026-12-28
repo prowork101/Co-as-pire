@@ -1,0 +1,11 @@
+/build/
+/dist/
+/artifacts/
+/CMakeUserPresets.json
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
+
+.venv/
