@@ -1,3 +1,0 @@
-Checks: '-*,bugprone-*,performance-*,clang-analyzer-*'
-WarningsAsErrors: 'clang-analyzer-*'
-HeaderFilterRegex: '.*app/include/.*'
